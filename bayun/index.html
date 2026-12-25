@@ -5,26 +5,101 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bayun: sleep timer for Android TV and projectors</title>
 <meta name="description" content="Bayun is a sleep timer for Android TV, projectors, phones and tablets: pause, screen off or full power-off when the timer ends, controlled with the remote.">
+<link rel="icon" href="img/icon.jpg">
+<meta property="og:title" content="Bayun: sleep timer for Android TV and projectors">
+<meta property="og:description" content="Fall asleep to a movie, and let your TV or projector switch itself off.">
+<meta property="og:image" content="https://kenaz8.eu/bayun/img/tv-overlay-en.jpg">
+<meta property="og:url" content="https://kenaz8.eu/bayun/">
 <style>
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6;color:#14162B;background:#E9EAF3;margin:0}
-main{max-width:760px;margin:0 auto;padding:24px 16px 64px;background:#fff}
-h1{color:#3F4FD0;font-size:1.8rem} h2{color:#3F4FD0;font-size:1.2rem;margin-top:1.6em}
-a{color:#3F4FD0;font-weight:600}
+:root{--bg:#141428;--card:#1c1d38;--line:#3b3f6e;--text:#eef0fb;--dim:#b4b8d8;--gold:#ffd36e;--link:#a9b6ff}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6;color:var(--text);background:var(--bg)}
+main{max-width:880px;margin:0 auto;padding:16px 16px 56px}
+nav{text-align:right;min-height:36px}
+nav button{font:inherit;font-weight:600;color:var(--text);background:transparent;border:1px solid var(--line);border-radius:999px;padding:4px 14px;margin-left:6px;cursor:pointer}
+nav button[aria-pressed=true]{background:var(--link);color:#14162b;border-color:var(--link)}
+header{text-align:center}
+.icon{border-radius:26px}
+h1{margin:8px 0 0;font-size:2.6rem;line-height:1.2}
+.tag{margin:4px 0 0;color:var(--gold);font-size:1.2rem}
+.lead{font-size:1.1rem;text-align:center;max-width:640px;margin:20px auto 8px}
+.soon{text-align:center;color:var(--dim);margin-bottom:24px}
+h2{font-size:1.4rem;margin:40px 0 12px;color:var(--gold)}
+a{color:var(--link);font-weight:600;overflow-wrap:anywhere}
+.shot{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);margin:0 0 16px}
+.phone{display:block;width:min(270px,70%);height:auto;border-radius:22px;border:1px solid var(--line);margin:0 auto}
+.cards{list-style:none;padding:0;margin:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.cards.three{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.cards li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.cards b{display:block}
+.cards span{color:var(--dim)}
+footer{margin-top:48px;text-align:center;color:var(--dim)}
+.js .lang{display:none}
+.js .lang.on{display:block}
+.lang+.lang{margin-top:56px}
+.js .lang+.lang{margin-top:0}
 </style>
+<script>document.documentElement.className='js'</script>
 </head>
 <body>
 <main>
-<h1>Bayun</h1>
-<p>Bayun is a sleep timer for Android TV, projectors, phones and tablets by Kenaz 8. Fall asleep to a video — when the timer ends, Bayun pauses playback, turns off the screen or powers off the device. Everything works with the remote. No ads. Since version 2.14 the app sends anonymous usage statistics and crash reports, which you can turn off.</p>
-
-<h2>Баюн</h2>
-<p>«Баюн» — таймер сна для Android TV, проекторов, телефонов и планшетов. Засыпайте под видео — по таймеру Баюн поставит паузу, выключит экран или выключит устройство целиком. Управление пультом. Без рекламы. С версии 2.14 приложение отправляет анонимную статистику и отчёты о сбоях, это можно выключить.</p>
-
-<h2>Privacy / Конфиденциальность</h2>
-<p><a href="privacy/">Privacy Policy / Политика конфиденциальности</a></p>
-
+<nav><button type="button" data-l="en">English</button><button type="button" data-l="ru">Русский</button></nav>
+<section class="lang" id="en" lang="en">
+<header><img class="icon" src="img/icon.jpg" width="112" height="112" alt="">
+<h1>Bayun</h1><p class="tag">A sleep timer for Android TV and projectors</p></header>
+<p class="lead">Fall asleep to a movie, and let your TV or projector switch itself off. Pick the time with the arrows, press OK and go to sleep. No touchscreen needed.</p>
+<p class="soon">Coming soon to Google Play. Now in closed testing.</p>
+<img class="shot" src="img/tv-overlay-en.jpg" width="1280" height="720" alt="Five-minute panel over the video" loading="lazy">
+<h2>How it works</h2><ul class="cards"><li><b>Quick tiles</b><span>15, 30, 45, 60 or 90 minutes, or your own time from 5 to 180 minutes.</span></li><li><b>Until the video ends</b><span>The timer waits for the current video to finish.</span></li><li><b>At time</b><span>Stop at a set time, for example 02:30.</span></li><li><b>Pause timer</b><span>Holds only the countdown; the video keeps playing.</span></li><li><b>Autostart</b><span>Off by default. The timer starts when you open a video app you ticked, during the hours you set.</span></li><li><b>Last choice remembered</b><span>Open Bayun, press OK, and the timer starts.</span></li></ul>
+<h2>When time is up</h2><ul class="cards three"><li><b>Pause</b><span>Stops playback.</span></li><li><b>Sleep</b><span>Pauses and turns the screen off.</span></li><li><b>Power off</b><span>Switches the whole device off.</span></li></ul>
+<h2>A gentle ending</h2><p>Five minutes before the end a small panel appears over the video: +10 min, Cancel or Hide. The volume fades out smoothly.</p>
+<h2>Screenshots</h2>
+<img class="shot" src="img/tv-main-en.jpg" width="1280" height="720" alt="Main screen on a TV" loading="lazy">
+<img class="shot" src="img/tv-running-en.jpg" width="1280" height="720" alt="Running timer on a TV" loading="lazy">
+<img class="phone" src="img/phone-en.jpg" width="540" height="1200" alt="Bayun on a phone" loading="lazy">
+<h2>Made for the remote</h2><p>Android TV and projectors first; phones and tablets too, with a quick-settings tile and notification buttons. Android 8 or newer; the Sleep action needs Android 9. English, Russian, Ukrainian and Romanian.</p>
+<h2>Privacy and permissions</h2><p>No ads. Anonymous usage statistics and crash reports only, and you can turn them off. All permissions are optional. The accessibility service turns the screen off or powers off the device, lets the remote control the panels and, only with Autostart on, reads the package name of the app on screen.</p>
+<p><a href="privacy/">Privacy Policy</a></p>
 <h2>Contact</h2>
-<p>bayun-support.balcony525@aleeas.com</p>
+<p><a href="mailto:bayun-support.balcony525@aleeas.com">bayun-support.balcony525@aleeas.com</a></p>
+<footer>© Kenaz 8</footer>
+</section>
+<section class="lang" id="ru" lang="ru">
+<header><img class="icon" src="img/icon.jpg" width="112" height="112" alt="">
+<h1>Баюн</h1><p class="tag">Таймер сна для Android TV и проекторов</p></header>
+<p class="lead">Засыпайте под фильм, а ТВ или проектор выключится сам. Выберите время стрелками, нажмите OK и спите. Сенсорный экран не нужен.</p>
+<p class="soon">Скоро в Google Play. Сейчас идёт закрытое тестирование.</p>
+<img class="shot" src="img/tv-overlay-ru.jpg" width="1280" height="720" alt="Плашка за пять минут поверх видео" loading="lazy">
+<h2>Как это работает</h2><ul class="cards"><li><b>Быстрые плитки</b><span>15, 30, 45, 60 или 90 минут либо своё время от 5 до 180 минут.</span></li><li><b>До конца ролика</b><span>Таймер ждёт, пока доиграет текущее видео.</span></li><li><b>Ко времени</b><span>Остановить в заданное время, например в 02:30.</span></li><li><b>Пауза таймера</b><span>Останавливает только отсчёт, видео играет дальше.</span></li><li><b>Автозапуск</b><span>По умолчанию выключен. Таймер запускается сам, когда в заданные часы вы открываете отмеченное приложение с видео.</span></li><li><b>Прошлый выбор запоминается</b><span>Откройте Баюн, нажмите OK, и таймер пошёл.</span></li></ul>
+<h2>Когда время вышло</h2><ul class="cards three"><li><b>Пауза</b><span>Останавливает воспроизведение.</span></li><li><b>Сон</b><span>Ставит на паузу и гасит экран.</span></li><li><b>Выключить</b><span>Выключает устройство целиком.</span></li></ul>
+<h2>Мягкий конец</h2><p>За пять минут до конца поверх видео появляется плашка: +10 мин, Отмена или Скрыть. Громкость плавно убавляется.</p>
+<h2>Скриншоты</h2>
+<img class="shot" src="img/tv-main-ru.jpg" width="1280" height="720" alt="Главный экран на ТВ" loading="lazy">
+<img class="shot" src="img/tv-running-ru.jpg" width="1280" height="720" alt="Идущий таймер на ТВ" loading="lazy">
+<img class="phone" src="img/phone-ru.jpg" width="540" height="1200" alt="Баюн на телефоне" loading="lazy">
+<h2>Сделано под пульт</h2><p>Сначала Android TV и проекторы, но работает и на телефонах и планшетах: есть плитка в шторке и кнопки в уведомлении. Android 8 и новее; для «Сна» нужен Android 9. Языки: русский, английский, украинский, румынский.</p>
+<h2>Конфиденциальность и разрешения</h2><p>Без рекламы. Только анонимная статистика и отчёты о сбоях, их можно выключить. Все разрешения необязательны. Служба спец. возможностей гасит экран или выключает устройство, даёт управлять плашками с пульта и, только при включённом автозапуске, видит имя пакета приложения на экране.</p>
+<p><a href="privacy/">Политика конфиденциальности</a></p>
+<h2>Связь</h2>
+<p><a href="mailto:bayun-support.balcony525@aleeas.com">bayun-support.balcony525@aleeas.com</a></p>
+<footer>© Kenaz 8</footer>
+</section>
 </main>
+<script>
+(function(){
+var saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
+var q=location.hash.slice(1);
+var lang=(q==='ru'||q==='en')?q:saved||(/^(ru|uk|be)/i.test(navigator.language)?'ru':'en');
+function show(l){
+  document.documentElement.lang=l;
+  document.querySelectorAll('.lang').forEach(function(s){s.classList.toggle('on',s.id===l)});
+  document.querySelectorAll('nav button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l)});
+}
+document.querySelectorAll('nav button').forEach(function(b){b.onclick=function(){
+  show(b.dataset.l);try{localStorage.setItem('lang',b.dataset.l)}catch(e){}
+}});
+show(lang);
+})();
+</script>
 </body>
 </html>
