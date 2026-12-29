@@ -17,7 +17,7 @@ hr{border:0;border-top:1px solid #DADDF1;margin:40px 0}
 <nav><a href="#en">English</a><a href="#ru">Русский</a></nav>
 <section lang="en">
 <h1 id="en">Privacy Policy for Bayun</h1>
-<p>Effective date: December 23, 2026</p>
+<p>Effective date: December 29, 2026</p>
 <p>Developer: Kenaz 8. Contact: bayun-support.balcony525@aleeas.com</p>
 <p>Bayun is a sleep timer for Android TV, projectors, phones and tablets. It pauses playback, turns off the screen or powers off the device when the timer ends. It contains no ads. Since version 2.14 it sends anonymous usage statistics and crash reports (see below), which you can turn off.</p>
 <ul>
@@ -26,10 +26,11 @@ hr{border:0;border-top:1px solid #DADDF1;margin:40px 0}
 <li><strong>Notification access (optional):</strong> used to find the media player that is playing (Android MediaSession) so the app can pause it and, for “Until the video ends”, know the remaining time of the current video. The app reads the player's playback state, the video title and its duration on the device only; it does not read the content of your notifications and stores nothing.</li>
 <li><strong>Display over other apps (optional):</strong> a fallback way to show the “N min to sleep” panel when the accessibility service is off.</li>
 <li><strong>Installed apps:</strong> the “After start” and “Autostart” lists show apps installed on your device so you can choose them. The lists are built on the device; only the apps you choose are saved, and they are not shared.</li>
+<li><strong>YouTube channel list (since 2.18):</strong> the app downloads the list of recommended channels from a Google Sheets document published by the developer — when you open the app (at most once every 15 minutes) and when you press “Refresh”. Nothing about you is sent with the request; as with any web request, Google receives your IP address. Your favorite channels and the channel timer length are stored on the device only. Choosing a channel opens it in YouTube or a browser, where Google’s privacy policy applies.</li>
 <li><strong>Notifications and foreground service:</strong> while the timer runs, a notification with the countdown and “+10 min” / “Cancel” buttons is shown. All local.</li>
 <li><strong>Backup:</strong> Android Auto Backup may copy the app settings to your Google account. The developer has no access to backups.</li>
 <li><strong>Usage statistics and crash reports:</strong> the app uses Google Firebase Analytics and Firebase Crashlytics. They receive app installation identifiers (not the Advertising ID, which is not collected); crash data (stack trace, time, device model and manufacturer, Android and app version, language, free memory and disk space); usage data (first launch, sessions, app screens, updates, approximate country derived from the IP address). Screen content, remote key presses, video titles and the list of your apps are never sent. Collection is on by default (legitimate interest in keeping the app stable); turn it off at any time in the “?” window of the app. Unsent crash reports are then deleted. Data already sent is kept by Google within Firebase retention periods (up to 90 days for Crashlytics). See <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>.</li>
-<li><strong>Third parties:</strong> data is not sold. It is processed only by Google Firebase on the developer’s behalf, as described above.</li>
+<li><strong>Third parties:</strong> data is not sold. Statistics and crash reports are processed only by Google Firebase on the developer’s behalf; the channel list is downloaded from Google, as described above.</li>
 <li><strong>Your rights:</strong> uninstall the app or clear its data to delete everything. Every permission can be turned off in Android Settings at any time.</li>
 <li><strong>Children:</strong> not directed at children under 13.</li>
 <li><strong>Changes:</strong> updated versions are published at the same link with a new effective date.</li>
@@ -38,7 +39,7 @@ hr{border:0;border-top:1px solid #DADDF1;margin:40px 0}
 <hr>
 <section lang="ru">
 <h1 id="ru">Политика конфиденциальности приложения «Баюн»</h1>
-<p>Дата вступления в силу: 23 декабря 2026</p>
+<p>Дата вступления в силу: 29 декабря 2026</p>
 <p>Разработчик: Kenaz 8. Контакт для вопросов: bayun-support.balcony525@aleeas.com</p>
 <p>«Баюн» — таймер сна для Android TV, проекторов, телефонов и планшетов. Когда таймер истекает, приложение ставит воспроизведение на паузу, выключает экран или выключает устройство. Рекламы нет. С версии 2.14 приложение отправляет анонимную статистику и отчёты о сбоях (раздел 8), это можно выключить.</p>
 <h2>1. Какие данные хранятся на устройстве</h2>
@@ -57,12 +58,14 @@ hr{border:0;border-top:1px solid #DADDF1;margin:40px 0}
 <p>Автоматическое резервное копирование Android может сохранить настройки приложения в вашем аккаунте Google. У разработчика доступа к копиям нет.</p>
 <h2>8. Статистика использования и отчёты о сбоях</h2>
 <p>Приложение использует Google Firebase Analytics и Firebase Crashlytics. Они получают идентификаторы установки приложения (рекламный идентификатор не собирается); данные о сбоях (стек вызовов, время, модель и производитель устройства, версии Android и приложения, язык, свободная память и место на диске); статистику использования (первый запуск, сессии, экраны приложения, обновления, приблизительная страна по IP-адресу). Содержимое экрана, нажатия пульта, названия видео и список ваших приложений не отправляются. Сбор включён по умолчанию (законный интерес в стабильной работе приложения); выключить его можно в любой момент в окне «?». Неотправленные отчёты о сбоях при этом удаляются. Уже отправленные данные хранятся у Google в пределах сроков Firebase (для Crashlytics до 90 дней). Подробнее: <a href="https://firebase.google.com/support/privacy">конфиденциальность Firebase</a>.</p>
-<p>Данные не продаются. Их обрабатывает только Google Firebase по поручению разработчика.</p>
-<h2>9. Ваши права и удаление данных</h2>
+<p>Данные не продаются. Статистику и отчёты о сбоях обрабатывает только Google Firebase по поручению разработчика.</p>
+<h2>9. Список YouTube-каналов (с версии 2.18)</h2>
+<p>Приложение скачивает список рекомендованных каналов из опубликованной разработчиком таблицы Google — при открытии приложения (не чаще раза в 15 минут) и по кнопке «Обновить». Сведения о вас с запросом не передаются; как при любом обращении к сайту, Google получает ваш IP-адрес. Избранные каналы и длительность таймера для каналов хранятся только на устройстве. Выбранный канал открывается в YouTube или браузере, где действует политика конфиденциальности Google.</p>
+<h2>10. Ваши права и удаление данных</h2>
 <p>Чтобы удалить все данные, удалите приложение или очистите его данные в настройках Android. Любое разрешение можно в любой момент выключить в настройках Android.</p>
-<h2>10. Дети</h2>
+<h2>11. Дети</h2>
 <p>Приложение не предназначено для детей младше 13 лет.</p>
-<h2>11. Изменения политики</h2>
+<h2>12. Изменения политики</h2>
 <p>Новая версия политики публикуется по этой же ссылке с новой датой вступления в силу.</p>
 </section>
 </main>
